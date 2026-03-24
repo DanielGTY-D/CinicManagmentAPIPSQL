@@ -1,0 +1,15 @@
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/bin/Debug/net10.0/Infrastructure.deps.json
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/bin/Debug/net10.0/Infrastructure.dll
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/bin/Debug/net10.0/Infrastructure.pdb
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/bin/Debug/net10.0/Domain.dll
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/bin/Debug/net10.0/Domain.pdb
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/obj/Debug/net10.0/Infrastructure.csproj.AssemblyReference.cache
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/obj/Debug/net10.0/Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/obj/Debug/net10.0/Infrastructure.AssemblyInfoInputs.cache
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/obj/Debug/net10.0/Infrastructure.AssemblyInfo.cs
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/obj/Debug/net10.0/Infrastructure.csproj.CoreCompileInputs.cache
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/obj/Debug/net10.0/Infrastr.15EFFBFE.Up2Date
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/obj/Debug/net10.0/Infrastructure.dll
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/obj/Debug/net10.0/refint/Infrastructure.dll
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/obj/Debug/net10.0/Infrastructure.pdb
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/obj/Debug/net10.0/ref/Infrastructure.dll

@@ -1,0 +1,17 @@
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Aplication/bin/Debug/net10.0/Aplication.deps.json
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Aplication/bin/Debug/net10.0/Aplication.dll
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Aplication/bin/Debug/net10.0/Aplication.pdb
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Aplication/bin/Debug/net10.0/Domain.dll
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Aplication/bin/Debug/net10.0/Infrastructure.dll
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Aplication/bin/Debug/net10.0/Domain.pdb
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Aplication/bin/Debug/net10.0/Infrastructure.pdb
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Aplication/obj/Debug/net10.0/Aplication.csproj.AssemblyReference.cache
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Aplication/obj/Debug/net10.0/Aplication.GeneratedMSBuildEditorConfig.editorconfig
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Aplication/obj/Debug/net10.0/Aplication.AssemblyInfoInputs.cache
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Aplication/obj/Debug/net10.0/Aplication.AssemblyInfo.cs
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Aplication/obj/Debug/net10.0/Aplication.csproj.CoreCompileInputs.cache
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Aplication/obj/Debug/net10.0/Aplication.csproj.Up2Date
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Aplication/obj/Debug/net10.0/Aplication.dll
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Aplication/obj/Debug/net10.0/refint/Aplication.dll
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Aplication/obj/Debug/net10.0/Aplication.pdb
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Aplication/obj/Debug/net10.0/ref/Aplication.dll
