@@ -15,3 +15,4 @@
 /home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Application/obj/Debug/net10.0/refint/Application.dll
 /home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Application/obj/Debug/net10.0/Application.pdb
 /home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Application/obj/Debug/net10.0/ref/Application.dll
+/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Application/obj/Debug/net10.0/Application.sourcelink.json
