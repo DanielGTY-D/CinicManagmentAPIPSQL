@@ -32,7 +32,7 @@ public class SpecialityService : ISpecialityService
         return MapToResponseDto(response);
     }
 
-    public async Task<SpecialityResponseDto> CreateSpecialityAsync(SpecialityRequestDto dto)
+    public async Task<SpecialityResponseDto> CreateSpecialityAsync( SpecialityRequestDto dto)
     {
         var request = new Speciality
         {

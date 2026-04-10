@@ -1,5 +1,6 @@
 using Application.DTOs.DoctorSchedule;
 using Application.Services.Interfaces;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
@@ -15,32 +16,37 @@ namespace ClinicMangmentAPIPSQL.Controllers
             _service = service;
         }
         
+        [Authorize(Roles = "doctor, admin")]
         [HttpGet]
         public async Task<ActionResult<IEnumerable<DoctorScheduleResponseDto>>> GetAllDoctorSchedulesAsync()
         {
             return Ok(await _service.GetAllDoctorSchedulesAsync());
         }
         
+        [Authorize(Roles = "doctor, admin")]
         [HttpGet("{id:int}")]
         public async Task<ActionResult<DoctorScheduleResponseDto>> GetDoctorScheduleByIdAsync(int id)
         {
             return Ok(await _service.GetDoctorScheduleByIdAsync(id));
         }
 
+        [Authorize(Roles = "doctor, admin")]
         [HttpPost]
         public async Task<ActionResult<DoctorScheduleResponseDto>> CreateDoctorScheduleAsync(
-            DoctorScheduleRequestDto dto)
+             [FromBody] DoctorScheduleRequestDto dto)
         {
             var result = await _service.CreateDoctorScheduleAsync(dto);
             return Created($"doctorSchedules/{result.Id}", result);
         }
         
+        [Authorize(Roles = "doctor, admin")]      
         [HttpPut("{id:int}")]
-        public async Task<ActionResult<DoctorScheduleResponseDto>> UpdateDoctorScheduleAsync(int id, DoctorScheduleUpdateDto dto)
+        public async Task<ActionResult<DoctorScheduleResponseDto>> UpdateDoctorScheduleAsync(int id, [FromBody] DoctorScheduleUpdateDto dto)
         {
             return Ok(await _service.UpdateDoctorScheduleAsync(id, dto));
         }       
         
+        [Authorize(Roles = "doctor, admin")]
         [HttpDelete("{id:int}")]
         public async Task<ActionResult<DoctorScheduleResponseDto>> DeleteDoctorScheduleAsync(int id)
         {

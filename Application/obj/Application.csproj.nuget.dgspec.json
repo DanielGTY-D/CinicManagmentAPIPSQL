@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Application/Application.csproj": {}
+    "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Application\\Application.csproj": {}
   },
   "projects": {
-    "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Application/Application.csproj": {
+    "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Application\\Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Application/Application.csproj",
+        "projectUniqueName": "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Application\\Application.csproj",
         "projectName": "Application",
-        "projectPath": "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Application/Application.csproj",
-        "packagesPath": "/home/me/.nuget/packages/",
-        "outputPath": "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Application/obj/",
+        "projectPath": "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Application\\Application.csproj",
+        "packagesPath": "C:\\Users\\creep\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Application\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/me/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\creep\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -26,11 +26,11 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Domain/Domain.csproj": {
-                "projectPath": "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Domain/Domain.csproj"
+              "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Domain\\Domain.csproj"
               },
-              "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/Infrastructure.csproj": {
-                "projectPath": "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/Infrastructure.csproj"
+              "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Infrastructure\\Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Infrastructure\\Infrastructure.csproj"
               }
             }
           }
@@ -45,11 +45,17 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
+          "dependencies": {
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.17.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -66,7 +72,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/me/.local/share/mise/installs/dotnet/10.0.103/sdk/10.0.103/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -344,17 +350,17 @@
         }
       }
     },
-    "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Domain/Domain.csproj": {
+    "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Domain\\Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Domain/Domain.csproj",
+        "projectUniqueName": "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Domain\\Domain.csproj",
         "projectName": "Domain",
-        "projectPath": "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Domain/Domain.csproj",
-        "packagesPath": "/home/me/.nuget/packages/",
-        "outputPath": "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Domain/obj/",
+        "projectPath": "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Domain\\Domain.csproj",
+        "packagesPath": "C:\\Users\\creep\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/me/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\creep\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -378,7 +384,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net10.0": {
@@ -399,7 +405,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/me/.local/share/mise/installs/dotnet/10.0.103/sdk/10.0.103/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -677,17 +683,17 @@
         }
       }
     },
-    "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/Infrastructure.csproj": {
+    "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Infrastructure\\Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Infrastructure\\Infrastructure.csproj",
         "projectName": "Infrastructure",
-        "projectPath": "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/Infrastructure.csproj",
-        "packagesPath": "/home/me/.nuget/packages/",
-        "outputPath": "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Infrastructure/obj/",
+        "projectPath": "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Infrastructure\\Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\creep\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/me/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\creep\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -699,8 +705,8 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Domain/Domain.csproj": {
-                "projectPath": "/home/me/Documentos/me_lab/ClinicMangmentAPIPSQL/Domain/Domain.csproj"
+              "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Domain\\Domain.csproj"
               }
             }
           }
@@ -715,7 +721,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net10.0": {
@@ -742,7 +748,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/me/.local/share/mise/installs/dotnet/10.0.103/sdk/10.0.103/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

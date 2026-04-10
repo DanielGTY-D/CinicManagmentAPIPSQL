@@ -1,5 +1,6 @@
 using Application.DTOs.User;
 using Application.Services.Interfaces;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ClinicMangmentAPIPSQL.Controllers
@@ -14,26 +15,30 @@ namespace ClinicMangmentAPIPSQL.Controllers
         {
             _service = service;
         }
-
+        
+        [Authorize(Roles = "admin")]
         [HttpGet]
         public async Task<ActionResult<IEnumerable<UserResponseDto>>> GetAllUsers()
         {
             return Ok(await _service.GetAllUsersAsync());
         }
-
+    
+        [Authorize(Roles = "admin, doctor")]
         [HttpGet("{id:int}")]
         public async Task<ActionResult<UserResponseDto>> GetUserById(int id)
         {
             return Ok( await _service.GetUserByIdAsync(id));
         }
 
+        [Authorize(Roles = "admin")]
         [HttpPost]
         public async Task<ActionResult<UserResponseDto>> CreateUser([FromBody] UserRequestDto dto)
         {
             var result = await _service.CreateUserAsync(dto);
             return Created($"users/{result.Id}", result);
         }
-
+        
+        [Authorize(Roles = "admin")]
         [HttpPut("{id:int}")]
         public async Task<ActionResult<UserResponseDto>> UpdateUser(
             int id,
@@ -42,7 +47,8 @@ namespace ClinicMangmentAPIPSQL.Controllers
         {
             return Ok(await _service.UpdateUserAsync(id, dto));
         }
-
+        
+        [Authorize(Roles = "admin")]
         [HttpDelete("{id:int}")]
         public async Task<ActionResult<UserResponseDto>> DeleteUser(
             int id,
@@ -53,6 +59,7 @@ namespace ClinicMangmentAPIPSQL.Controllers
         }
         
         //
+        [Authorize(Roles = "admin")]
         [HttpGet("unassigned")]
         public async Task<ActionResult<IEnumerable<UserResponseDto>>> GetUnAssignedUsers()
         {

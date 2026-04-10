@@ -79,7 +79,8 @@ public class RoleService : IRoleService
 
         role.IsDeleted = true;
 
-        await _uow.Roles.UpdateAsync(role);
+        // await _uow.Roles.UpdateAsync(role); 
+        await _uow.Roles.RemoveAsync(role);
         var result = await _uow.CompleteAsync();
 
         if (result == 0)

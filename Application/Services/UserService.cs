@@ -40,14 +40,14 @@ public class UserService : IUserService
             Email = dto.Email,
             FirstName = dto.FirstName.Trim(),
             LastName = dto.LastName.Trim(),
-            Username = dto.Username.Trim(),
-            RoleId = dto.RoleId,
+            Username = $"{dto.FirstName.Trim()} {dto.LastName.Trim()}",
+            RoleId = 2, // TODO: Esto esta hardcodeado, hace falta eliminar y volver a crear la base de datos
             PasswordHash = dto.PasswordHash.Trim(),
             IsActive = true,
             IsDeleted = false,
             IsAssigned = false,
             DesactivationReason = null,
-            CreatedAt = DateTime.Today,
+            CreatedAt = DateTime.UtcNow,
             UpdatedAt = null,
         };
 
@@ -73,6 +73,7 @@ public class UserService : IUserService
         user.LastName = dto.LastName;
         user.FirstName = dto.FirstName;
         user.UpdatedAt = DateTime.Today;
+        user.RoleId = dto.RoleId;
 
         await _uow.Users.UpdateAsync(user);
         var result = await _uow.CompleteAsync();
@@ -118,12 +119,12 @@ public class UserService : IUserService
             FirstName = user.FirstName,
             LastName = user.LastName,
             Username = user.Username,
-            Role = new RoleResponseDto
+            Role = user.Role != null ?  new RoleResponseDto
             {
                 Id = user.RoleId,
                 Name = user.Role.Name,
                 IsActive = user.Role.IsActive,
-            },
+            } : null,
             IsActive = user.IsActive,
             IsDeleted = user.IsDeleted,
             DesactivationReason = user.DesactivationReason,

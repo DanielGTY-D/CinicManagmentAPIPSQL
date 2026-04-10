@@ -38,7 +38,7 @@ public class ConsultingRoomService : IConsultngRoomService
         {
             RoomNumber = dto.RoomNumber,
             Floor = dto.Floor,
-            IsAvailable = dto.IsAvailable,
+            IsAvailable = dto.IsAvailable ?? true,
             CreatedAt = DateTime.UtcNow,
             IsActive = true,
             IsDeleted = false
@@ -62,7 +62,7 @@ public class ConsultingRoomService : IConsultngRoomService
 
         consultingRoom.RoomNumber = dto.RoomNumber;
         consultingRoom.Floor = dto.Floor;
-        consultingRoom.IsAvailable = dto.IsAvailable;
+        consultingRoom.IsAvailable = dto.IsAvailable ?? true;
         consultingRoom.UpdatedAt = DateTime.UtcNow;
 
         await _uow.ConsultingRooms.UpdateAsync(consultingRoom);

@@ -41,7 +41,7 @@ public class BillingService : IBillingService
         {
             Amount = dto.Amount,
             PaymentMethod = dto.PaymentMethod,
-            InvoiceNumber = dto.InvoiceNumber,
+            InvoiceNumber = Guid.NewGuid(),
             AppointmentId = dto.AppointmentId,
             PatientId = dto.PatientId,
             CreatedAt = DateTime.UtcNow
@@ -65,7 +65,6 @@ public class BillingService : IBillingService
 
         billing.Amount = dto.Amount;
         billing.PaymentMethod = dto.PaymentMethod;
-        billing.InvoiceNumber = dto.InvoiceNumber;
         billing.AppointmentId = dto.AppointmentId;
         billing.PatientId = dto.PatientId;
         billing.UpdatedAt = DateTime.UtcNow;
