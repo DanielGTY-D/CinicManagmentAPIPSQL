@@ -32,3 +32,16 @@
 /mnt/storage/projects/me_lab/my_projects/ClinicMangmentAPIPSQL/Domain/obj/Debug/net10.0/Domain.dll
 /mnt/storage/projects/me_lab/my_projects/ClinicMangmentAPIPSQL/Domain/obj/Debug/net10.0/refint/Domain.dll
 /mnt/storage/projects/me_lab/my_projects/ClinicMangmentAPIPSQL/Domain/obj/Debug/net10.0/Domain.pdb
+C:\Users\creep\Downloads\projects\me_lab\my_projects\ClinicMangmentAPIPSQL\Domain\bin\Debug\net10.0\Domain.deps.json
+C:\Users\creep\Downloads\projects\me_lab\my_projects\ClinicMangmentAPIPSQL\Domain\bin\Debug\net10.0\Domain.dll
+C:\Users\creep\Downloads\projects\me_lab\my_projects\ClinicMangmentAPIPSQL\Domain\bin\Debug\net10.0\Domain.pdb
+C:\Users\creep\Downloads\projects\me_lab\my_projects\ClinicMangmentAPIPSQL\Domain\obj\Debug\net10.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\creep\Downloads\projects\me_lab\my_projects\ClinicMangmentAPIPSQL\Domain\obj\Debug\net10.0\Domain.AssemblyInfoInputs.cache
+C:\Users\creep\Downloads\projects\me_lab\my_projects\ClinicMangmentAPIPSQL\Domain\obj\Debug\net10.0\Domain.AssemblyInfo.cs
+C:\Users\creep\Downloads\projects\me_lab\my_projects\ClinicMangmentAPIPSQL\Domain\obj\Debug\net10.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\creep\Downloads\projects\me_lab\my_projects\ClinicMangmentAPIPSQL\Domain\obj\Debug\net10.0\Domain.sourcelink.json
+C:\Users\creep\Downloads\projects\me_lab\my_projects\ClinicMangmentAPIPSQL\Domain\obj\Debug\net10.0\Domain.dll
+C:\Users\creep\Downloads\projects\me_lab\my_projects\ClinicMangmentAPIPSQL\Domain\obj\Debug\net10.0\refint\Domain.dll
+C:\Users\creep\Downloads\projects\me_lab\my_projects\ClinicMangmentAPIPSQL\Domain\obj\Debug\net10.0\Domain.pdb
+C:\Users\creep\Downloads\projects\me_lab\my_projects\ClinicMangmentAPIPSQL\Domain\obj\Debug\net10.0\ref\Domain.dll
+C:\Users\creep\Downloads\projects\me_lab\my_projects\ClinicMangmentAPIPSQL\Domain\obj\Debug\net10.0\Domain.csproj.AssemblyReference.cache

@@ -1,7 +1,7 @@
 using Application.DTOs.Auth;
+using Application.DTOs.User;
 using Application.Services.Interfaces;
 using Microsoft.AspNetCore.Authorization;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ClinicMangmentAPIPSQL.Controllers
@@ -24,6 +24,13 @@ namespace ClinicMangmentAPIPSQL.Controllers
             var token = await _service.LoginAsync(dto);
 
             return Ok(new { token });
+        }
+
+        [AllowAnonymous]
+        [HttpPost("register")]
+        public async Task<ActionResult<UserResponseDto>> Register([FromBody] UserRequestDto dto)
+        {
+            return Ok(await _service.RegisterAsync(dto));
         }
     }
 }

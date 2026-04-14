@@ -9,10 +9,10 @@ namespace ClinicMangmentAPIPSQL.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    public class PatientController : ControllerBase
+    public class PatientsController : ControllerBase
     {
         private readonly IPatientService _service;
-        public PatientController(IPatientService service)
+        public PatientsController(IPatientService service)
         {
             _service = service;
         }

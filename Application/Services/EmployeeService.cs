@@ -48,7 +48,6 @@ public class EmployeeService : IEmployeeService
             UserId = dto.UserId,
             CreatedAt = DateTime.UtcNow,
             IsActive = true,
-            IsDeleted = false,
             Nominas = dto.Nomina is not null
                 ? new List<Nomina>
                 {
@@ -72,7 +71,6 @@ public class EmployeeService : IEmployeeService
                 SpecialityId = dto.Doctor.SpecialityId,
                 ConsultingRoomId = dto.Doctor.ConsultingRoomId,
                 IsActive = true,
-                IsDeleted = false,
             };
         }
 
@@ -112,7 +110,6 @@ public class EmployeeService : IEmployeeService
         if (employee is null)
             throw new NotFoundException("Employee not found");
 
-        employee.IsDeleted = true;
 
         await _uow.Employees.UpdateAsync(employee);
         var result = await _uow.CompleteAsync();
@@ -144,7 +141,6 @@ public class EmployeeService : IEmployeeService
                         LastName = e.User.LastName,
                         Username = e.User.Username,
                         IsActive = e.User.IsActive,
-                        IsDeleted = e.User.IsDeleted,
                         CreatedAt = e.User.CreatedAt,
                         Role =
                             e.User.Role == null
@@ -175,7 +171,6 @@ public class EmployeeService : IEmployeeService
                         CreatedAt = e.Doctor.CreatedAt,
                         UpdatedAt = e.Doctor.UpdatedAt,
                         IsActive = e.Doctor.IsActive,
-                        IsDeleted = e.Doctor.IsDeleted,
                         Speciality =
                             e.Doctor.Speciality == null
                                 ? null!

@@ -12,6 +12,8 @@ public class UserUpdateDto
     [EmailAddress(ErrorMessage = "El email no tiene un formato válido")]
     [StringLength(100, ErrorMessage = "El email no puede superar los 100 caracteres")]
     public string Email { get; set; } = string.Empty;
+    
+    public string? ProfileImage { get; set; }
 
     [Required(ErrorMessage = "El nombre es requerido")]
     [StringLength(50, MinimumLength = 2, ErrorMessage = "El nombre debe tener entre 2 y 50 caracteres")]

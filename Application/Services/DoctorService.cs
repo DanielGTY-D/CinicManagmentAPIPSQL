@@ -43,7 +43,6 @@ public class DoctorService : IDoctorService
             ConsultingRoomId = dto.ConsultingRoomId,
             CreatedAt = DateTime.UtcNow,
             IsActive = true,
-            IsDeleted = false,
         };
 
         await _uow.Doctors.AddAsync(request);
@@ -83,8 +82,6 @@ public class DoctorService : IDoctorService
         if (doctor is null)
             throw new NotFoundException("Doctor not found");
 
-        doctor.IsDeleted = true;
-
         await _uow.Doctors.UpdateAsync(doctor);
         var result = await _uow.CompleteAsync();
 
@@ -103,7 +100,6 @@ public class DoctorService : IDoctorService
             CreatedAt = d.CreatedAt,
             UpdatedAt = d.UpdatedAt,
             IsActive = d.IsActive,
-            IsDeleted = d.IsDeleted,
             DesactivationReason = d.DesactivationReason,
             Speciality =
                 d.Speciality == null

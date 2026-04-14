@@ -20,6 +20,6 @@ public interface IUnitOfWork : IDisposable
     IRoleRepository Roles { get; }
     ISpecialityRepository Specialities { get; }
     IUserRepository Users { get; }
-
+    IUploadImageRepository UploadImages { get; }
     Task<int> CompleteAsync();
 }

@@ -44,11 +44,11 @@ public class UserService : IUserService
             RoleId = 2, // TODO: Esto esta hardcodeado, hace falta eliminar y volver a crear la base de datos
             PasswordHash = dto.PasswordHash.Trim(),
             IsActive = true,
-            IsDeleted = false,
             IsAssigned = false,
             DesactivationReason = null,
             CreatedAt = DateTime.UtcNow,
             UpdatedAt = null,
+            ProfileImage = null,
         };
 
         await _uow.Users.AddAsync(request);
@@ -74,6 +74,7 @@ public class UserService : IUserService
         user.FirstName = dto.FirstName;
         user.UpdatedAt = DateTime.Today;
         user.RoleId = dto.RoleId;
+        user.ProfileImage = dto.ProfileImage;
 
         await _uow.Users.UpdateAsync(user);
         var result = await _uow.CompleteAsync();
@@ -91,7 +92,7 @@ public class UserService : IUserService
         if (user is null)
             throw new NotFoundException("User not found");
 
-        user.IsDeleted = true;
+        user.IsActive = true;
         user.DesactivationReason = DesactivationReason;
 
         await _uow.Users.UpdateAsync(user);
@@ -126,7 +127,6 @@ public class UserService : IUserService
                 IsActive = user.Role.IsActive,
             } : null,
             IsActive = user.IsActive,
-            IsDeleted = user.IsDeleted,
             DesactivationReason = user.DesactivationReason,
             CreatedAt = user.CreatedAt,
         };

@@ -45,7 +45,6 @@ public class PatientService : IPatientService
             UserId = dto.UserId,
             CreatedAt = DateTime.UtcNow,
             IsActive = true,
-            IsDeleted = false
         };
 
         await _uow.Patients.AddAsync(request);
@@ -105,7 +104,6 @@ public class PatientService : IPatientService
             CreatedAt = p.CreatedAt,
             UpdatedAt = p.UpdatedAt,
             IsActive = p.IsActive,
-            IsDeleted = p.IsDeleted,
             DesactivationReason = p.DesactivationReason,
             User = p.User == null ? null! : new UserResponseDto
             {
@@ -115,7 +113,6 @@ public class PatientService : IPatientService
                 LastName = p.User.LastName,
                 Username = p.User.Username,
                 IsActive = p.User.IsActive,
-                IsDeleted = p.User.IsDeleted,
                 CreatedAt = p.User.CreatedAt,
                 Role = p.User.Role == null ? null! : new RoleResponseDto
                 {

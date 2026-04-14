@@ -92,7 +92,7 @@ public class AppointmentService : IAppointmentService
 
         if (appointment is null)
             throw new NotFoundException("Appointment not found");
-
+        
         await _uow.Appointments.RemoveAsync(appointment);
         var result = await _uow.CompleteAsync();
 
@@ -119,7 +119,6 @@ public class AppointmentService : IAppointmentService
                 BloodGroup = a.Patient.BloodGroup,
                 Allergies = a.Patient.Allergies,
                 IsActive = a.Patient.IsActive,
-                IsDeleted = a.Patient.IsDeleted,
                 CreatedAt = a.Patient.CreatedAt,
                 User = a.Patient.User == null ? null! : new UserResponseDto
                 {
@@ -129,7 +128,6 @@ public class AppointmentService : IAppointmentService
                     LastName = a.Patient.User.LastName,
                     Username = a.Patient.User.Username,
                     IsActive = a.Patient.User.IsActive,
-                    IsDeleted = a.Patient.User.IsDeleted,
                     CreatedAt = a.Patient.User.CreatedAt,
                     Role = a.Patient.User.Role == null ? null! : new RoleResponseDto
                     {
@@ -144,7 +142,6 @@ public class AppointmentService : IAppointmentService
                 Id = a.Doctor.Id,
                 LicenseNumber = a.Doctor.LicenseNumber,
                 IsActive = a.Doctor.IsActive,
-                IsDeleted = a.Doctor.IsDeleted,
                 CreatedAt = a.Doctor.CreatedAt,
                 Speciality = a.Doctor.Speciality == null ? null! : new SpecialityResponseDto
                 {
@@ -168,7 +165,6 @@ public class AppointmentService : IAppointmentService
                 Floor = a.ConsultingRoom.Floor,
                 IsAvailable = a.ConsultingRoom.IsAvailable,
                 IsActive = a.ConsultingRoom.IsActive,
-                IsDeleted = a.ConsultingRoom.IsDeleted,
                 CreatedAt = a.ConsultingRoom.CreatedAt
             },
             Billing = a.Billing == null ? null : new BillingResponseDto

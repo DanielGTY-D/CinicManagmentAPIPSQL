@@ -112,7 +112,6 @@ public class BillingService : IBillingService
                 BloodGroup = b.Patient.BloodGroup,
                 Allergies = b.Patient.Allergies,
                 IsActive = b.Patient.IsActive,
-                IsDeleted = b.Patient.IsDeleted,
                 CreatedAt = b.Patient.CreatedAt,
                 User = b.Patient.User == null ? null! : new UserResponseDto
                 {
@@ -122,7 +121,6 @@ public class BillingService : IBillingService
                     LastName = b.Patient.User.LastName,
                     Username = b.Patient.User.Username,
                     IsActive = b.Patient.User.IsActive,
-                    IsDeleted = b.Patient.User.IsDeleted,
                     CreatedAt = b.Patient.User.CreatedAt,
                     Role = b.Patient.User.Role == null ? null! : new RoleResponseDto
                     {

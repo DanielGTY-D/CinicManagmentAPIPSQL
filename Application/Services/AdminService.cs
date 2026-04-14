@@ -41,7 +41,6 @@ public class AdminService : IAdminService
             UserId = dto.UserId,
             CreatedAt = DateTime.UtcNow,
             IsActive = true,
-            IsDeleted = false
         };
 
         await _uow.Admins.AddAsync(request);
@@ -96,7 +95,6 @@ public class AdminService : IAdminService
             CreatedAt = a.CreatedAt,
             UpdatedAt = a.UpdatedAt,
             IsActive = a.IsActive,
-            IsDeleted = a.IsDeleted,
             DesactivationReason = a.DesactivationReason,
             User = new UserResponseDto
             {
@@ -112,7 +110,6 @@ public class AdminService : IAdminService
                     IsActive = a.User.Role.IsActive,
                 },
                 IsActive = a.User.IsActive,
-                IsDeleted = a.User.IsDeleted,
                 DesactivationReason = a.User.DesactivationReason,
                 CreatedAt = a.User.CreatedAt,
                 UpdatedAt = a.User.UpdatedAt

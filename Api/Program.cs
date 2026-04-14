@@ -8,7 +8,17 @@ using Infrastructure.Repositories;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
-using NuGet.Common;
+using Microsoft.OpenApi.Models;
+using dotenv.net;
+using dotenv.net.Utilities;
+using Infrastructure.External.Cloudinary;
+
+// utilizar variables de entorno
+DotEnv.Fluent()
+    .WithExceptions()
+    .WithEnvFiles("C:\\Users\\creep\\Downloads\\projects\\me_lab\\my_projects\\ClinicMangmentAPIPSQL\\Infrastructure\\.env")
+    .WithTrimValues()
+    .Load();
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -38,14 +48,11 @@ builder.Services.AddScoped<IAdminService, AdminService>();
 builder.Services.AddScoped<IAuthService, AuthService>();
 //servicio de jwt
 builder.Services.AddScoped<ITokenService, TokenService>();
+// Servicio de subida de imagenes 
+builder.Services.AddScoped<IUploadImageService, UploadImageService>();
 
 // Registrar UnitOfWork
 builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
-
-// Agregar Swagger
-builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen();
-
 // definir la politica de CORS
 builder.Services.AddCors(options =>
 {
@@ -75,7 +82,8 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme).AddJw
         IssuerSigningKey = new SymmetricSecurityKey(key),
         ClockSkew = TimeSpan.Zero // ⏱️ Sin tolerancia de expiración
     };
-
+    
+    // Manejo customizado de errores
     options.Events = new JwtBearerEvents
     {
         // Token inválido, expirado o ausente → 401
@@ -123,16 +131,48 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme).AddJw
     };
 });
 
+builder.Services.AddAuthorization();
 
-// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
-builder.Services.AddOpenApi();
+// Agregar JWT Autorizacion a swagger
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen(options =>
+{
+    options.SwaggerDoc("v1", new OpenApiInfo { Title = "Mi API", Version = "v1" });
+
+    options.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
+    {
+        Name         = "Authorization",
+        Type         = SecuritySchemeType.Http,
+        Scheme       = "Bearer",
+        BearerFormat = "JWT",
+        In           = ParameterLocation.Header,
+        Description  = "Ingresa el token JWT"
+    });
+
+    options.AddSecurityRequirement(new OpenApiSecurityRequirement
+    {
+        {
+            new OpenApiSecurityScheme
+            {
+                Reference = new OpenApiReference
+                {
+                    Type = ReferenceType.SecurityScheme,
+                    Id   = "Bearer"
+                }
+            },
+            Array.Empty<string>()
+        }
+    });
+});
+
+// Que .net recoga las variables automaticamente 
+builder.Configuration.AddEnvironmentVariables();
 
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
-    app.MapOpenApi();
     app.UseSwagger();
     app.UseSwaggerUI();
 }

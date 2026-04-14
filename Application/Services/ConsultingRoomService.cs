@@ -41,7 +41,6 @@ public class ConsultingRoomService : IConsultngRoomService
             IsAvailable = dto.IsAvailable ?? true,
             CreatedAt = DateTime.UtcNow,
             IsActive = true,
-            IsDeleted = false
         };
 
         await _uow.ConsultingRooms.AddAsync(request);
@@ -101,7 +100,6 @@ public class ConsultingRoomService : IConsultngRoomService
             CreatedAt = c.CreatedAt,
             UpdatedAt = c.UpdatedAt,
             IsActive = c.IsActive,
-            IsDeleted = c.IsDeleted,
             DesactivationReason = c.DesactivationReason
         };
     }

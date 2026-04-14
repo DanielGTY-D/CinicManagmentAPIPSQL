@@ -7,10 +7,10 @@ namespace ClinicMangmentAPIPSQL.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]
-public class PrescriptionController : ControllerBase
+public class PrescriptionsController : ControllerBase
 {
     private readonly IPrescriptionService _service;
-    public PrescriptionController(IPrescriptionService service)
+    public PrescriptionsController(IPrescriptionService service)
     {
         _service = service;
     }

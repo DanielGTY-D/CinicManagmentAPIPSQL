@@ -30,13 +30,13 @@ namespace ClinicMangmentAPIPSQL.Controllers
             return Ok( await _service.GetUserByIdAsync(id));
         }
 
-        [Authorize(Roles = "admin")]
-        [HttpPost]
-        public async Task<ActionResult<UserResponseDto>> CreateUser([FromBody] UserRequestDto dto)
-        {
-            var result = await _service.CreateUserAsync(dto);
-            return Created($"users/{result.Id}", result);
-        }
+        // Este es para el registro?
+        // [HttpPost]
+        // public async Task<ActionResult<UserResponseDto>> CreateUser([FromBody] UserRequestDto dto)
+        // {
+        //     var result = await _service.CreateUserAsync(dto);
+        //     return Created($"users/{result.Id}", result);
+        // }
         
         [Authorize(Roles = "admin")]
         [HttpPut("{id:int}")]

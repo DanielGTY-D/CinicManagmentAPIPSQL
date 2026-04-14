@@ -1,5 +1,6 @@
 using Application.DTOs.Auth;
 using Application.DTOs.Token;
+using Application.DTOs.User;
 using Application.Exceptions;
 using Application.Services.Interfaces;
 using Domain.Interfaces;
@@ -10,11 +11,13 @@ public class AuthService : IAuthService
 {
     private readonly IUnitOfWork _uow;
     private readonly ITokenService _tokenService;
+    private readonly IUserService _userService;
 
-    public AuthService(IUnitOfWork unitOfWork, ITokenService tokenService)
+    public AuthService(IUnitOfWork unitOfWork, ITokenService tokenService, IUserService userService)
     {
         _uow = unitOfWork;
         _tokenService = tokenService;
+        _userService = userService;
     }
 
     public async Task<string> LoginAsync(AuthLoginRequestDto dto)
@@ -40,5 +43,15 @@ public class AuthService : IAuthService
         var token = _tokenService.GenerateToken(tokenDto);
 
         return token;
+    }
+
+    public async Task<UserResponseDto> RegisterAsync(UserRequestDto dto)
+    {
+        var userExists = await _uow.Users.FindByEmailAsync(dto.Email);
+
+        if (userExists is not null)
+            throw new ConflictException("User already exists");
+
+        return await _userService.CreateUserAsync(dto);
     }
 }

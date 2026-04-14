@@ -1,5 +1,7 @@
 using Domain.Interfaces;
 using Infrastructure.Data;
+using Infrastructure.External.Cloudinary;
+using Microsoft.Extensions.Configuration;
 
 namespace Infrastructure.Repositories;
 
@@ -7,10 +9,12 @@ public class UnitOfWork : IUnitOfWork
 {
     
     private readonly AppDbContext _context;
+    private readonly IConfiguration _configuration;
 
-    public UnitOfWork(AppDbContext context)
+    public UnitOfWork(AppDbContext context, IConfiguration configuration)
     {
         _context = context;
+        _configuration = configuration;
         Admins = new AdminRepository(_context);
         Appointments = new AppointmentRepository(_context);
         Billings = new BillingRepository(_context);
@@ -27,6 +31,7 @@ public class UnitOfWork : IUnitOfWork
         Roles = new RoleRepository(_context);
         Specialities = new SpecialityRepository(_context);
         Users = new UserRepository(_context);
+        UploadImages = new UploadImageRepository(_configuration);
     }
 
     public IAdminRepository Admins { get; private set; }
@@ -45,6 +50,7 @@ public class UnitOfWork : IUnitOfWork
     public IRoleRepository Roles { get; private set; }
     public ISpecialityRepository Specialities { get; private set; }
     public IUserRepository Users { get; private set; }
+    public IUploadImageRepository UploadImages { get; }
 
     public async Task<int> CompleteAsync()
     {

@@ -39,7 +39,6 @@ public class RoleService : IRoleService
             Name = dto.Name.Trim().ToLower(),
             CreatedAt = DateTime.UtcNow,
             IsActive = true,
-            IsDeleted = false,
         };
 
         await _uow.Roles.AddAsync(request);
@@ -77,7 +76,7 @@ public class RoleService : IRoleService
         if (role is null)
             throw new NotFoundException("Role not found");
 
-        role.IsDeleted = true;
+        role.IsActive = false;
 
         // await _uow.Roles.UpdateAsync(role); 
         await _uow.Roles.RemoveAsync(role);
@@ -98,7 +97,6 @@ public class RoleService : IRoleService
             CreatedAt = r.CreatedAt,
             UpdatedAt = r.UpdatedAt,
             IsActive = r.IsActive,
-            IsDeleted = r.IsDeleted,
             DesactivationReason = r.DesactivationReason,
         };
     }
